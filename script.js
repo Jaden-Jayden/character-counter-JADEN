@@ -21,7 +21,7 @@ area.addEventListener("input", function () {
 	word.textContent = content === "" ? 0 : words.length;
 });
 
-/*
+
 // ===== MY CODE START =====
 const lettersInput = document.getElementById("letters");
 const resultsDiv = document.getElementById("results");
@@ -74,4 +74,21 @@ function updateLetterTracking() {
 });
 
 }
-*/
+
+area.addEventListener("input", updateLetterTracking);
+lettersInput.addEventListener("input", updateLetterTracking);
+/*const message = document.getElementById("message");
+const count = document.getElementById("count");
+const counte = document.getElementById("counte");
+
+
+
+message.addEventListener("input", () => {
+	count.innerText = message.value.length;
+
+	counte = wordList.filter(function (element) {
+		return element != "";
+	});
+
+	counte.textContent = counte.length;
+});*/

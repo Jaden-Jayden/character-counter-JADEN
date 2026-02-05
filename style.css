@@ -91,3 +91,13 @@ h1 {
 	border-bottom-right-radius: 12px;
 	text-align: right;
 }
+progress {
+	width: 250px;
+	height: 18px;
+	transition: value 0.3s ease;
+}
+.percent {
+	font-size: 0.9em;
+	color: #555;
+	margin-left: 6px;
+}
